@@ -1,0 +1,96 @@
+{
+  "roles": [
+    {
+      "id": "wife_partner",
+      "name": "Maria (Co-Owner)",
+      "role": "partner",
+      "hireCost": 0,
+      "dailyWage": 0,
+      "speed": 1.25,
+      "accuracy": 0.98,
+      "reliability": 1.0,
+      "color": "#E63946",
+      "unlockStage": 99,
+      "philModeOnly": true,
+      "description": "Phil's better half! Handles register, drinks, serving, and table resets in Phil Mode."
+    },
+    {
+      "id": "cashier",
+      "name": "Maya R.",
+      "role": "cashier",
+      "hireCost": 90,
+      "dailyWage": 68,
+      "speed": 1.0,
+      "accuracy": 0.96,
+      "reliability": 0.95,
+      "color": "#4EA8DE",
+      "unlockStage": 2,
+      "description": "Greets 19th St regulars, rings up orders at the POS, and pours fountain drinks."
+    },
+    {
+      "id": "grill_cook",
+      "name": "Devon T.",
+      "role": "grill_cook",
+      "hireCost": 130,
+      "dailyWage": 92,
+      "speed": 1.05,
+      "accuracy": 0.94,
+      "reliability": 0.93,
+      "color": "#F77F00",
+      "unlockStage": 3,
+      "description": "Drops ribeye and burgers on the flat-top, flips on cue, and pulls steak before it burns."
+    },
+    {
+      "id": "fryer_op",
+      "name": "Carlos M.",
+      "role": "fryer_op",
+      "hireCost": 105,
+      "dailyWage": 74,
+      "speed": 1.1,
+      "accuracy": 0.95,
+      "reliability": 0.94,
+      "color": "#FCBF49",
+      "unlockStage": 3,
+      "description": "Runs the deep fryers—drops fries, onion rings, and tenders and pulls golden baskets."
+    },
+    {
+      "id": "prep_cook",
+      "name": "Tasha W.",
+      "role": "prep_cook",
+      "hireCost": 115,
+      "dailyWage": 80,
+      "speed": 1.08,
+      "accuracy": 0.97,
+      "reliability": 0.96,
+      "color": "#2EC4B6",
+      "unlockStage": 4,
+      "description": "Preps cold hoagies, assembles completed sandwiches at expo, and delivers orders!"
+    },
+    {
+      "id": "server_cleaner",
+      "name": "Jordy K.",
+      "role": "cleaner",
+      "hireCost": 85,
+      "dailyWage": 62,
+      "speed": 1.2,
+      "accuracy": 0.99,
+      "reliability": 0.95,
+      "color": "#9B5DE5",
+      "unlockStage": 2,
+      "description": "Delivers ready orders from expo to tables and buses dirty tables fast so new guests sit."
+    },
+    {
+      "id": "manager",
+      "name": "Coach Tony",
+      "role": "manager",
+      "hireCost": 220,
+      "dailyWage": 125,
+      "speed": 1.25,
+      "accuracy": 0.99,
+      "reliability": 0.98,
+      "color": "#06D6A0",
+      "unlockStage": 5,
+      "description": "Floats across every bottleneck—Register, Grill, Fryer, Expo, and Tables—keeping morale high."
+    }
+  ]
+}

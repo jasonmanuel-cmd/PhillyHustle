@@ -1,0 +1,305 @@
+{
+  "ingredients": [
+    { "id": "steak", "name": "Thinly Sliced Ribeye", "unit": "portions", "packSize": 10, "baseCost": 28.0, "category": "protein", "storage": "fridge" },
+    { "id": "burger_patty", "name": "Burger Patties", "unit": "patties", "packSize": 10, "baseCost": 18.0, "category": "protein", "storage": "fridge" },
+    { "id": "chicken_strips", "name": "Chicken Tenders", "unit": "portions", "packSize": 10, "baseCost": 16.0, "category": "protein", "storage": "freezer" },
+    { "id": "hoagie_roll", "name": "Philly Hoagie Rolls", "unit": "rolls", "packSize": 12, "baseCost": 10.5, "category": "bread", "storage": "pantry" },
+    { "id": "burger_bun", "name": "Toasted Burger Buns", "unit": "buns", "packSize": 12, "baseCost": 8.0, "category": "bread", "storage": "pantry" },
+    { "id": "white_american", "name": "White American Cheese", "unit": "slices", "packSize": 20, "baseCost": 9.0, "category": "cheese", "storage": "fridge" },
+    { "id": "cheez_whiz", "name": "Authentic Philly Cheez Whiz", "unit": "scoops", "packSize": 16, "baseCost": 12.0, "category": "cheese", "storage": "pantry" },
+    { "id": "peppers_onions", "name": "Bell Peppers & Onions", "unit": "portions", "packSize": 15, "baseCost": 7.5, "category": "produce", "storage": "fridge" },
+    { "id": "lettuce_tomato", "name": "Crisp Lettuce & Tomato", "unit": "portions", "packSize": 15, "baseCost": 6.5, "category": "produce", "storage": "fridge" },
+    { "id": "sauces", "name": "Mayo / Marinara / BBQ", "unit": "servings", "packSize": 24, "baseCost": 6.0, "category": "sauce", "storage": "pantry" },
+    { "id": "fries", "name": "Straight-Cut Fries", "unit": "baskets", "packSize": 14, "baseCost": 10.0, "category": "frozen", "storage": "freezer" },
+    { "id": "onion_rings", "name": "Crispy Onion Rings", "unit": "baskets", "packSize": 12, "baseCost": 11.5, "category": "frozen", "storage": "freezer" },
+    { "id": "drinks_syrup", "name": "Fountain Sodas & Tea", "unit": "cups", "packSize": 20, "baseCost": 9.0, "category": "beverage", "storage": "pantry" }
+  ],
+  "suppliers": [
+    {
+      "id": "valley_wholesale",
+      "name": "Central Valley Wholesale",
+      "tagline": "Balanced local Bakersfield distributor. Reliable pricing.",
+      "costMultiplier": 1.0,
+      "qualityBonus": 0,
+      "deliveryDelayRisk": 0.08
+    },
+    {
+      "id": "philly_direct",
+      "name": "North Philly Direct Imports",
+      "tagline": "Authentic East Coast rolls & Whiz. +12% price, +10% tip boost on cheesesteaks.",
+      "costMultiplier": 1.12,
+      "qualityBonus": 0.1,
+      "deliveryDelayRisk": 0.14
+    },
+    {
+      "id": "quick_mart",
+      "name": "19th St Quick-Supply",
+      "tagline": "Emergency same-morning local pickup. +22% price, zero delay risk.",
+      "costMultiplier": 1.22,
+      "qualityBonus": 0,
+      "deliveryDelayRisk": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "philly_cheesesteak",
+      "name": "Philly Cheesesteak",
+      "shortName": "Philly Classic",
+      "category": "cheesesteak",
+      "price": 11.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 1,
+      "station": "grill",
+      "cookTimeSec": 6.5,
+      "description": "Thinly sliced steak cooked to order with melted white American cheese, bell peppers, onions, and mayo.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "white_american",
+        "toppings": ["peppers_onions", "mayo"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "white_american": 1, "peppers_onions": 1, "sauces": 1 }
+    },
+    {
+      "id": "cheesesteak_whiz",
+      "name": "Cheesesteak Whiz",
+      "shortName": "Whiz Classic",
+      "category": "cheesesteak",
+      "price": 11.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 1,
+      "station": "grill",
+      "cookTimeSec": 6.5,
+      "description": "Authentic Cheez Whiz straight from Philly over ribeye steak, bell peppers, onions, and mayo.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "cheez_whiz",
+        "toppings": ["peppers_onions", "mayo"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "cheez_whiz": 1, "peppers_onions": 1, "sauces": 1 }
+    },
+    {
+      "id": "chop_cheese_whiz",
+      "name": "Chop Cheese Whiz Philly",
+      "shortName": "Chop Whiz",
+      "category": "cheesesteak",
+      "price": 11.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 2,
+      "station": "grill",
+      "cookTimeSec": 7.0,
+      "description": "Finely chopped steak seared with authentic Philly Cheez Whiz, bell peppers, onions, and mayo.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "cheez_whiz",
+        "toppings": ["peppers_onions", "mayo"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "cheez_whiz": 1, "peppers_onions": 1, "sauces": 1 }
+    },
+    {
+      "id": "pizza_steak",
+      "name": "Pizza Steak",
+      "shortName": "Pizza Steak",
+      "category": "cheesesteak",
+      "price": 11.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 3,
+      "station": "grill",
+      "cookTimeSec": 7.0,
+      "description": "Sliced ribeye smothered in tangy marinara sauce and melted white American cheese.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "white_american",
+        "toppings": ["marinara"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "white_american": 1, "sauces": 1 }
+    },
+    {
+      "id": "western_cheesesteak",
+      "name": "BBQ Onion Ring Cheesesteak",
+      "shortName": "Western Steak",
+      "category": "cheesesteak",
+      "price": 12.0,
+      "isAuthenticPrice": true,
+      "unlockStage": 4,
+      "station": "grill",
+      "cookTimeSec": 7.5,
+      "description": "Western style: Philly steak topped with smoky BBQ sauce, crispy onion rings, and melted cheese.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "white_american",
+        "toppings": ["bbq", "onion_rings"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "white_american": 1, "sauces": 1, "onion_rings": 1 }
+    },
+    {
+      "id": "fries_steak_sandwich",
+      "name": "Loaded Fries Cheesesteak",
+      "shortName": "Fries Steak",
+      "category": "cheesesteak",
+      "price": 12.0,
+      "isAuthenticPrice": true,
+      "unlockStage": 5,
+      "station": "grill",
+      "cookTimeSec": 7.5,
+      "description": "Philly ribeye, bell peppers, onions, melted cheese, and golden fries stuffed right inside the roll.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "white_american",
+        "toppings": ["peppers_onions", "fries"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "white_american": 1, "peppers_onions": 1, "fries": 1 }
+    },
+    {
+      "id": "cold_hoagie",
+      "name": "Cold Cheesesteak Hoagie",
+      "shortName": "Cold Hoagie",
+      "category": "cold",
+      "price": 11.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 2,
+      "station": "prep",
+      "cookTimeSec": 4.0,
+      "description": "Served cold with chilled sliced beef, crisp lettuce, fresh tomatoes, and creamy mayo on a soft roll.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "hoagie_roll",
+        "cheese": "white_american",
+        "toppings": ["lettuce_tomato", "mayo"]
+      },
+      "ingredients": { "steak": 1, "hoagie_roll": 1, "white_american": 1, "lettuce_tomato": 1, "sauces": 1 }
+    },
+    {
+      "id": "classic_burger",
+      "name": "Burger Hut Cheeseburger",
+      "shortName": "Hut Burger",
+      "category": "burger",
+      "price": 9.99,
+      "isAuthenticPrice": false,
+      "unlockStage": 2,
+      "station": "grill",
+      "cookTimeSec": 5.5,
+      "description": "Paying tribute to the 1978 19th St Burger Hut legacy—seared beef patty, American cheese, lettuce & tomato.",
+      "recipe": {
+        "protein": "burger_patty",
+        "bread": "burger_bun",
+        "cheese": "white_american",
+        "toppings": ["lettuce_tomato", "mayo"]
+      },
+      "ingredients": { "burger_patty": 1, "burger_bun": 1, "white_american": 1, "lettuce_tomato": 1, "sauces": 1 }
+    },
+    {
+      "id": "regular_fries",
+      "name": "Regular French Fries",
+      "shortName": "Reg Fries",
+      "category": "side",
+      "price": 4.0,
+      "isAuthenticPrice": true,
+      "unlockStage": 1,
+      "station": "fryer",
+      "cookTimeSec": 4.5,
+      "description": "Crispy golden straight-cut fries seasoned with black pepper.",
+      "recipe": { "fryItem": "fries" },
+      "ingredients": { "fries": 1 }
+    },
+    {
+      "id": "large_fries",
+      "name": "Large French Fries",
+      "shortName": "Lg Fries",
+      "category": "side",
+      "price": 6.0,
+      "isAuthenticPrice": true,
+      "unlockStage": 2,
+      "station": "fryer",
+      "cookTimeSec": 5.5,
+      "description": "Generous shareable basket of crispy straight-cut fries.",
+      "recipe": { "fryItem": "fries" },
+      "ingredients": { "fries": 2 }
+    },
+    {
+      "id": "onion_rings",
+      "name": "Crispy Onion Rings",
+      "shortName": "Onion Rings",
+      "category": "side",
+      "price": 4.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 2,
+      "station": "fryer",
+      "cookTimeSec": 5.0,
+      "description": "Golden-brown onion rings with a light, crunchy batter.",
+      "recipe": { "fryItem": "onion_rings" },
+      "ingredients": { "onion_rings": 1 }
+    },
+    {
+      "id": "chicken_tenders",
+      "name": "Chicken Tenders (3 pc)",
+      "shortName": "Tenders",
+      "category": "side",
+      "price": 5.99,
+      "isAuthenticPrice": true,
+      "unlockStage": 3,
+      "station": "fryer",
+      "cookTimeSec": 6.0,
+      "description": "Three crispy golden-brown white-meat chicken tenders.",
+      "recipe": { "fryItem": "chicken_strips" },
+      "ingredients": { "chicken_strips": 1 }
+    },
+    {
+      "id": "chicken_strip_basket",
+      "name": "Chicken Strip Basket",
+      "shortName": "Strip Basket",
+      "category": "basket",
+      "price": 10.15,
+      "isAuthenticPrice": true,
+      "unlockStage": 4,
+      "station": "fryer",
+      "cookTimeSec": 6.5,
+      "description": "3 chicken strips served with 3 onion rings and crispy crinkle fries.",
+      "recipe": { "fryItem": "chicken_strips" },
+      "ingredients": { "chicken_strips": 1, "onion_rings": 1, "fries": 1 }
+    },
+    {
+      "id": "steak_fries",
+      "name": "Steak Loaded Fries",
+      "shortName": "Steak Fries",
+      "category": "specialty",
+      "price": 12.0,
+      "isAuthenticPrice": true,
+      "unlockStage": 4,
+      "station": "grill",
+      "cookTimeSec": 7.0,
+      "description": "Golden fries smothered with ribeye steak, bell peppers, onions, and 6 slices of melted American cheese.",
+      "recipe": {
+        "protein": "steak",
+        "bread": "none",
+        "cheese": "white_american",
+        "toppings": ["peppers_onions", "fries"]
+      },
+      "ingredients": { "steak": 1, "fries": 1, "white_american": 2, "peppers_onions": 1 }
+    },
+    {
+      "id": "fountain_drink",
+      "name": "Fountain Drink (Coke / Sprite / Tea)",
+      "shortName": "Drink",
+      "category": "drink",
+      "price": 2.75,
+      "isAuthenticPrice": false,
+      "unlockStage": 1,
+      "station": "drink",
+      "cookTimeSec": 1.5,
+      "description": "Ice-cold Coca-Cola, Sprite, Pepsi, Dr. Pepper, or Lipton Iced Tea.",
+      "recipe": { "drink": true },
+      "ingredients": { "drinks_syrup": 1 }
+    }
+  ],
+  "extras": {
+    "extraMeatPrice": 2.17,
+    "extraCheesePrice": 1.62,
+    "onionRingUpgradePrice": 2.0
+  }
+}

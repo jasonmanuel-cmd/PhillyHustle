@@ -1,0 +1,78 @@
+{
+  "categories": [
+    {
+      "id": "grill",
+      "name": "Flat-Top Grill",
+      "description": "Sear ribeye steak and Burger Hut patties with precision heat.",
+      "levels": [
+        { "level": 1, "name": "Starter Single Flat-Top", "cost": 0, "slots": 2, "speedMult": 1.0, "burnGraceSec": 5.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "24\" Commercial Griddle", "cost": 220, "slots": 3, "speedMult": 1.2, "burnGraceSec": 6.5, "visualTier": 2, "unlockStage": 1 },
+        { "level": 3, "name": "Dual-Zone Philly Steel Grill", "cost": 480, "slots": 4, "speedMult": 1.4, "burnGraceSec": 8.0, "visualTier": 3, "unlockStage": 3 },
+        { "level": 4, "name": "High-Capacity Turbo Flat-Top", "cost": 850, "slots": 5, "speedMult": 1.65, "burnGraceSec": 11.0, "visualTier": 4, "unlockStage": 5 }
+      ]
+    },
+    {
+      "id": "fryer",
+      "name": "Deep Fryer",
+      "description": "Drop crispy fries, onion rings, and chicken tenders.",
+      "levels": [
+        { "level": 1, "name": "Single Countertop Fryer", "cost": 0, "slots": 1, "speedMult": 1.0, "burnGraceSec": 5.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "Double-Basket Fryer", "cost": 180, "slots": 2, "speedMult": 1.2, "burnGraceSec": 6.5, "visualTier": 2, "unlockStage": 2 },
+        { "level": 3, "name": "Commercial Dual Vat Fryer", "cost": 420, "slots": 3, "speedMult": 1.45, "burnGraceSec": 9.0, "visualTier": 3, "unlockStage": 3 },
+        { "level": 4, "name": "Auto-Lift Digital Fryer", "cost": 720, "slots": 4, "speedMult": 1.7, "burnGraceSec": 14.0, "visualTier": 4, "unlockStage": 5 }
+      ]
+    },
+    {
+      "id": "register",
+      "name": "Register & POS",
+      "description": "Speed up order intake, ticket printing, and checkout.",
+      "levels": [
+        { "level": 1, "name": "Classic Mechanical Register", "cost": 0, "orderTimeMult": 1.0, "tipBonus": 0.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "Touchscreen POS Terminal", "cost": 160, "orderTimeMult": 1.35, "tipBonus": 0.03, "visualTier": 2, "unlockStage": 2 },
+        { "level": 3, "name": "Kitchen Display & Auto-Tickets", "cost": 380, "orderTimeMult": 1.7, "tipBonus": 0.07, "visualTier": 3, "unlockStage": 4 }
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Dining Room & Seating",
+      "description": "Add tables, comfy booths, and Bakersfield-meets-Philly decor.",
+      "levels": [
+        { "level": 1, "name": "4 Classic Diner Tables", "cost": 0, "tables": 4, "patienceBonus": 1.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "6 Tables + Warm Pendant Lights", "cost": 240, "tables": 6, "patienceBonus": 1.12, "visualTier": 2, "unlockStage": 2 },
+        { "level": 3, "name": "8 Tables + Brick Mural & Booths", "cost": 540, "tables": 8, "patienceBonus": 1.25, "visualTier": 3, "unlockStage": 4 },
+        { "level": 4, "name": "19th St Flagship Dining Hall", "cost": 920, "tables": 10, "patienceBonus": 1.4, "visualTier": 4, "unlockStage": 6 }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Fridge & Cold Storage",
+      "description": "Expand ingredient storage capacity and cut spoilage.",
+      "levels": [
+        { "level": 1, "name": "Under-Counter Reach-In", "cost": 0, "capacityPerIngredient": 25, "wasteReduction": 0.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "Double Stainless Fridge", "cost": 175, "capacityPerIngredient": 45, "wasteReduction": 0.15, "visualTier": 2, "unlockStage": 2 },
+        { "level": 3, "name": "Commercial Walk-In Cooler", "cost": 430, "capacityPerIngredient": 80, "wasteReduction": 0.35, "visualTier": 3, "unlockStage": 4 }
+      ]
+    },
+    {
+      "id": "prep",
+      "name": "Prep & Assembly Station",
+      "description": "Faster roll slicing, Whiz ladling, and expo packaging.",
+      "levels": [
+        { "level": 1, "name": "Manual Prep Counter", "cost": 0, "prepSpeedMult": 1.0, "accuracyTipBonus": 0.0, "visualTier": 1, "unlockStage": 1 },
+        { "level": 2, "name": "Heated Whiz Well & Bain-Marie", "cost": 190, "prepSpeedMult": 1.3, "accuracyTipBonus": 0.05, "visualTier": 2, "unlockStage": 2 },
+        { "level": 3, "name": "Dual Expo Assembly Line", "cost": 460, "prepSpeedMult": 1.65, "accuracyTipBonus": 0.12, "visualTier": 3, "unlockStage": 4 }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Bakersfield Marketing",
+      "description": "Grow foot traffic from Downtown offices, CSUB, and foodies.",
+      "levels": [
+        { "level": 1, "name": "19th St Sidewalk A-Frame Sign", "cost": 0, "trafficMult": 1.0, "reputationGainMult": 1.0, "unlockStage": 1 },
+        { "level": 2, "name": "Local Foodie & Radio Shoutouts", "cost": 200, "trafficMult": 1.25, "reputationGainMult": 1.15, "unlockStage": 2 },
+        { "level": 3, "name": "Best of Bakersfield Campaign", "cost": 480, "trafficMult": 1.5, "reputationGainMult": 1.3, "unlockStage": 4 },
+        { "level": 4, "name": "Citywide Cheesesteak Fame", "cost": 880, "trafficMult": 1.8, "reputationGainMult": 1.5, "unlockStage": 6 }
+      ]
+    }
+  ]
+}

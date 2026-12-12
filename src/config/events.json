@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "whiz_no_onion_swap",
+      "title": "A Day in Phil's Shoes: The Ticket Flip-Flop",
+      "category": "customer_story",
+      "minDay": 1,
+      "description": "A downtown office regular orders a Cheesesteak Whiz with NO onions, watches you sear the peppers & onions, and suddenly says: 'Wait—actually throw those grilled onions back on!'",
+      "choices": [
+        {
+          "label": "Smile & hook them up fresh ($8 food cost)",
+          "effects": { "cash": -8, "reputation": 4, "tipBonus": 0.12, "patienceMult": 1.05 }
+        },
+        {
+          "label": "Politely explain the ticket is locked (keep speed)",
+          "effects": { "cash": 0, "reputation": -1, "cookSpeedMult": 1.05 }
+        }
+      ]
+    },
+    {
+      "id": "trailer_regulars",
+      "title": "A Day in Phil's Shoes: Food Trailer OGs",
+      "category": "community",
+      "minDay": 1,
+      "description": "A crew that used to line up at your old portable trailer rolls through 19th Street asking if you still make it 'the North Philly way'!",
+      "choices": [
+        {
+          "label": "Comp them a basket of Fries & tell stories (-$12)",
+          "effects": { "cash": -12, "reputation": 6, "trafficMult": 1.15, "tipBonus": 0.1 }
+        },
+        {
+          "label": "Give them a warm welcome & fast service",
+          "effects": { "cash": 0, "reputation": 3, "trafficMult": 1.05 }
+        }
+      ]
+    },
+    {
+      "id": "courthouse_catering",
+      "title": "Downtown Courthouse Rush Order",
+      "category": "opportunity",
+      "minDay": 2,
+      "description": "A legal team two blocks over calls in for an immediate 10-sandwich lunch pickup—high revenue if you can handle the grill heat!",
+      "choices": [
+        {
+          "label": "Accept the rush catering! (+$95 cash, busier crowd)",
+          "effects": { "cash": 95, "reputation": 4, "trafficMult": 1.25, "patienceMult": 0.9 }
+        },
+        {
+          "label": "Decline politely to protect dine-in speed",
+          "effects": { "cash": 0, "reputation": 1, "patienceMult": 1.08 }
+        }
+      ]
+    },
+    {
+      "id": "whiz_delivery_delay",
+      "title": "Cheez Whiz Shipment Delayed on I-5",
+      "category": "supply",
+      "minDay": 2,
+      "description": "Your East Coast Cheez Whiz crate is stuck in traffic! You need to secure authentic Whiz before the 11:30 AM rush.",
+      "choices": [
+        {
+          "label": "Pay emergency courier ($25) for +12 Whiz scoops",
+          "effects": { "cash": -25, "addInventory": { "cheez_whiz": 12 }, "reputation": 2 }
+        },
+        {
+          "label": "Stretch current stock & push White American",
+          "effects": { "cash": 0, "reputation": -2, "tipBonus": -0.05 }
+        }
+      ]
+    },
+    {
+      "id": "bakersfield_heatwave",
+      "title": "106°F Bakersfield Heatwave",
+      "category": "equipment",
+      "minDay": 3,
+      "description": "The Central Valley sun is blazing and the kitchen A/C is struggling next to the flat-top!",
+      "choices": [
+        {
+          "label": "Call HVAC quick-tune & buy cold drinks for staff (-$35)",
+          "effects": { "cash": -35, "cookSpeedMult": 1.08, "reputation": 2 }
+        },
+        {
+          "label": "Prop open the side door & power through",
+          "effects": { "cash": 0, "patienceMult": 0.92, "cookSpeedMult": 0.94 }
+        }
+      ]
+    },
+    {
+      "id": "viral_foodie_reel",
+      "title": "Viral Bakersfield Foodie Reel!",
+      "category": "marketing",
+      "minDay": 3,
+      "description": "A local food creator just posted a slow-mo cheese-pull of your Philly Cheesesteak! Lines are forming down 19th Street.",
+      "choices": [
+        {
+          "label": "Bring your A-game! (+45% traffic today)",
+          "effects": { "trafficMult": 1.45, "reputation": 5, "tipBonus": 0.1 }
+        },
+        {
+          "label": "Cap mobile orders to keep quality tight (+20% traffic)",
+          "effects": { "trafficMult": 1.2, "reputation": 3, "patienceMult": 1.05 }
+        }
+      ]
+    },
+    {
+      "id": "burger_hut_nostalgia",
+      "title": "A Day in Phil's Shoes: Sehoon Abe Park's Regular",
+      "category": "customer_story",
+      "minDay": 2,
+      "description": "An old-timer who ate at Burger Hut in 1984 walks in, checks out the menu board, and asks if you still honor the classic griddle soul.",
+      "choices": [
+        {
+          "label": "Sear him a Burger Hut classic on the house (-$10)",
+          "effects": { "cash": -10, "reputation": 6, "tipBonus": 0.08 }
+        },
+        {
+          "label": "Recommend the Philly Cheesesteak & chat",
+          "effects": { "cash": 0, "reputation": 3 }
+        }
+      ]
+    },
+    {
+      "id": "health_inspection",
+      "title": "Surprise Kern County Health Inspection",
+      "category": "operations",
+      "minDay": 4,
+      "description": "Inspector walks in right before lunch! Clean stations and cold-storage discipline will earn an 'A' placard.",
+      "choices": [
+        {
+          "label": "Deep-sanitize line & verify fridge temps (-$20, +6 Rep)",
+          "effects": { "cash": -20, "reputation": 6, "patienceMult": 0.96 }
+        },
+        {
+          "label": "Rely on daily routine (risky if stations are messy)",
+          "effects": { "cash": 0, "reputation": 1 }
+        }
+      ]
+    },
+    {
+      "id": "friday_night_rush",
+      "title": "Sold Out Warning! 19th Street Packed",
+      "category": "rush",
+      "minDay": 4,
+      "description": "Word got out that Phil's sells out before closing! Hungry crowds are flooding the counter early.",
+      "choices": [
+        {
+          "label": "Open the throttle—full speed ahead! (+35% traffic)",
+          "effects": { "trafficMult": 1.35, "tipBonus": 0.12, "reputation": 4 }
+        },
+        {
+          "label": "Focus on steady ticket accuracy (+15% traffic)",
+          "effects": { "trafficMult": 1.15, "patienceMult": 1.1 }
+        }
+      ]
+    },
+    {
+      "id": "equipment_tuneup",
+      "title": "Flat-Top Thermostat Drift",
+      "category": "equipment",
+      "minDay": 3,
+      "description": "One corner of the flat-top is running 25 degrees hotter than normal during prep.",
+      "choices": [
+        {
+          "label": "Recalibrate regulator right now (-$30)",
+          "effects": { "cash": -30, "cookSpeedMult": 1.06 }
+        },
+        {
+          "label": "Cook around the hot spot today (faster burn risk)",
+          "effects": { "cash": 0, "cookSpeedMult": 0.92 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "gameTitle": "The Philly Hustle",
+  "subtitle": "Phil's Cheesesteaks & More — From Grill to Empire",
+  "studio": "Chaotically Organized AI (COAI)",
+  "restaurant": {
+    "name": "Phil's Cheesesteaks & More",
+    "legacyName": "Historic Burger Hut Location (Est. 1978)",
+    "address": "1112 19th St, Downtown Bakersfield, CA 93301",
+    "phone": "(661) 323-1084",
+    "altPhone": "(661) 372-3640",
+    "websiteUrl": "https://bakersfieldcheesesteak.com/",
+    "orderOnlineUrl": "https://bakersfieldcheesesteak.com/",
+    "hours": {
+      "monFri": "10:30 AM – 3:00 PM",
+      "saturday": "10:30 AM – 2:00 PM",
+      "sunday": "Closed"
+    },
+    "storySummary": "Born in North Philly, perfected in a Bakersfield food trailer, and now holding down the legendary 19th Street Burger Hut storefront—blending authentic Philly Cheez Whiz, thinly sliced steak, Boricua warmth, and classic diner comfort.",
+    "tagline": "Authentic North Philly Flavor in Downtown Bakersfield — Come Early Before We Sell Out!"
+  },
+  "palette": {
+    "brickRed": "#9E2A2B",
+    "whizGold": "#F4A226",
+    "steelDark": "#1E242B",
+    "cream": "#FAF3E0",
+    "charcoal": "#12151A",
+    "emerald": "#2D936C"
+  },
+  "rewardsConfig": {
+    "realRewardsEnabled": false,
+    "ownerNotice": "Real-world promotional redemptions are disabled by default until explicitly authorized and configured with server-side validation by Phil's Cheesesteaks & More.",
+    "promoBanner": "Visit us IRL at 1112 19th St, Bakersfield! Mon–Fri 10:30 AM–3:00 PM, Sat 10:30 AM–2:00 PM."
+  },
+  "realPhilBenchmark": {
+    "name": "Real Phil (Owner Benchmark)",
+    "bestDayProfit": 640,
+    "bestDayOrders": 44,
+    "bestStreak": 18
+  }
+}
